@@ -37,12 +37,12 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/felix-rodriguez/react-permission-auth.git"
+    "url": "https://github.com/felixrolando/react-permission-auth.git"
   },
   "bugs": {
-    "url": "https://github.com/felix-rodriguez/react-permission-auth/issues"
+    "url": "https://github.com/felixrolando/react-permission-auth/issues"
   },
-  "homepage": "https://github.com/felix-rodriguez/react-permission-auth#readme",
+  "homepage": "https://github.com/felixrolando/react-permission-auth#readme",
   "peerDependencies": {
     "react": ">=16.8.0",
     "react-dom": ">=16.8.0"
